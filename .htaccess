@@ -1,0 +1,6 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /complaint-box/
+    RewriteCond %{REQUEST_URI} !^/complaint-box/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
